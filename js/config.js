@@ -14,7 +14,7 @@ window.MAFA_CONFIG = {
 
   // 4) Optional homepage background slideshow. Add picture links like:
   //    slideshow: ["images/slide1.jpg", "images/slide2.jpg"],
-  slideshow: [],
+  slideshow: ["images/vadodara1.jpg", "images/vadodara2.jpg", "images/vadodara3.jpg", "images/vadodara4.jpg"],
 
   // 5) Optional picture replacements (see README). Example:
   //    images: { rajiv: "images/new-rajiv.jpg" }
