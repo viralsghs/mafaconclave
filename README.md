@@ -57,6 +57,7 @@ All team photos are portrait (4:5) JPG files of 640 x 800 pixels in the folder i
 To replace one, upload a new file with exactly the same name (for example rajiv.jpg) and commit.
 Best results: send a clear, front-facing photo of at least 800 x 1000 pixels.
 Names: rajiv, shivam, ramesh, hemant, nikesh, rajesh, piyush, navin, kamlesh, kumar, malhar, kishor, jagdish, dhimant.
+All team photos now share the same soft-blue background. Replacement photos should use the same background, so send new photos to the website team rather than uploading them directly.
 
 ## 5. Google Drive
 
@@ -73,3 +74,13 @@ Google does not officially support showing Drive pictures on other websites, so 
 - There is no admin panel and no registration form here. Registration happens on the external link.
 - The partners section has been removed.
 - When the preview is no longer needed: Settings, Pages, switch publishing off, or delete the repository.
+- The IFAS and GOA logos are transparent PNG files (images/ifas.png and images/goa.png), so they sit cleanly on the coloured background.
+
+## 7. What changed in version 3 (3 December 2026)
+
+- Soft section colours (sky blue, mint, peach, lavender, aqua, sand), with a faint foot-and-ankle watermark and a small foot icon beside each section label.
+- Committee titles shown in navy ribbons with an orange accent and a foot icon.
+- IFAS and GOA logos without the white rectangle.
+- The "Be part of MAFA Conclave 2027" band removed from both options.
+- Committee and message photos replaced with the common-background portraits.
+
