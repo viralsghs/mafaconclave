@@ -1,67 +1,75 @@
-# MAFA Conclave 2027: website preview for GitHub Pages
+# MAFA Conclave 2027: website preview (two options)
 
-This folder is a complete, clickable preview of the MAFA 2027 website.
-It uses plain HTML, CSS and JavaScript, so it can be shown free on GitHub Pages.
-It is for committee review. The final website will be built on WordPress.
+This package gives the committee two designs to compare:
+
+- Option 1: multi-page website  (open: option1/index.html)
+- Option 2: one-page website    (open: option2/index.html)
+
+The first page (index.html) lets visitors choose between them.
+Both options share the same settings file (js/config.js), the same pictures (images folder) and the same colours.
+This is a preview. The final website will be built on WordPress.
 
 ## 1. Put it on GitHub (about 10 minutes, no coding)
 
 1. Create a free account at github.com and sign in.
-2. Click the "+" at the top right, then "New repository".
-3. Repository name: mafa2027-preview. Choose "Public". Tick "Add a README file". Click "Create repository".
-4. In the new repository click "Add file", then "Upload files".
-5. On your computer, unzip this package and open the folder. Select EVERYTHING inside it
-   (index.html, the css, js and images folders, and all the other files) and drag it into the GitHub page.
-   Do not upload the outer folder itself: index.html must sit at the top level of the repository.
-6. Wait until the upload finishes, then click "Commit changes".
-7. Click "Settings" (repository tab), then "Pages" in the left menu.
-8. Under "Build and deployment", set Source to "Deploy from a branch". Branch: main. Folder: / (root). Click "Save".
-9. Wait one or two minutes and refresh. GitHub shows your link, which looks like:
-   https://YOUR-USERNAME.github.io/mafa2027-preview/
-10. Send that link to the committee. Menu names on GitHub can look slightly different; the idea is the same.
+2. Click "+" at the top right, then "New repository". Name: mafa2027-preview. Choose "Public". Click "Create repository".
+   (If you already made this repository: open it, delete the old files, or simply create a new repository.)
+3. Click "Add file", then "Upload files".
+4. On your computer, unzip this package and open the folder. Select EVERYTHING inside it
+   (index.html, option1, option2, css, js, images and the other files) and drag it into the GitHub page.
+   Do not upload the outer folder itself: index.html must sit at the top level.
+5. Wait until the upload finishes, then click "Commit changes".
+6. Click "Settings", then "Pages". Under "Build and deployment" choose "Deploy from a branch", branch "main", folder "/ (root)". Click "Save".
+7. After one or two minutes GitHub shows your link:
+      https://YOUR-USERNAME.github.io/mafa2027-preview/            (choose Option 1 or 2)
+      https://YOUR-USERNAME.github.io/mafa2027-preview/option1/    (multi-page)
+      https://YOUR-USERNAME.github.io/mafa2027-preview/option2/    (one-page)
 
-## 2. Change the registration link, brochure and date
+## 2. Settings you can change (file: js/config.js)
 
-1. In the repository open the folder "js", then the file "config.js".
-2. Click the pencil icon (Edit this file).
-3. Type your links between the quotation marks:
-   - registrationUrl: the external registration website. Every "Register Now" button then opens it.
-   - brochureUrl: a link to the brochure PDF. Every "Download Brochure" button opens it.
-   - eventDate: the countdown date and time (already set to 3 April 2027, 8:00 AM India time).
-4. Click "Commit changes". The website updates in about one minute.
+On GitHub open js/config.js, click the pencil icon, change the text between the quotation marks, then "Commit changes".
+The website updates in about one minute, in both options.
 
-## 3. Photos and Google Drive
+- registrationUrl : link for every "Register Now" button
+- brochureUrl     : link for every "Download Brochure" button
+- eventDate       : countdown date and time
+- contactPhone    : phone number shown in the footer and on the registration and travel sections
+- contactEmail    : email address shown in the same places
+- slideshow       : homepage background photos (see below)
+- images          : optional picture replacements
 
-Recommended way (reliable):
-- Keep the original photos in your shared Google Drive folder, so the whole team can find them.
-- Put the web-size copy of each photo in the "images" folder on GitHub.
-- To replace a photo: on GitHub open the "images" folder, click "Add file", "Upload files", and upload the new
-  JPG with exactly the same file name (for example rajiv.jpg). Click "Commit changes".
+## 3. Homepage slideshow photos
 
-Optional way (using a Google Drive link directly):
-- In Google Drive set the picture to "Anyone with the link can view".
-- Copy the file ID from the link (the long text between /d/ and /view).
-- In config.js, inside images, add a line such as:
-    rajiv: "https://drive.google.com/thumbnail?id=FILE_ID&sz=w1000",
-- Warning: Google does not officially support showing Drive pictures on other websites. It works today but can
-  stop working without notice, and it can be slow. Use it only for the preview, never for the final website.
+SIZE: 1920 x 1000 pixels (landscape, about 2:1). JPG. Each file under 400 KB. Use 3 to 5 photos.
+Tips:
+- Keep the important part of the photo in the middle or right. On a computer the logo card covers the left side.
+- On a phone the left and right edges are trimmed, so keep the subject near the centre.
+- Use bright, sharp photos of Vadodara and foot and ankle subjects. No text on the photos.
+How to add:
+1. On GitHub open the folder images, then the folder slides. Click "Add file", "Upload files", upload the photos, "Commit changes".
+2. Open js/config.js and write, with your own file names:
+     slideshow: ["images/slides/slide1.jpg", "images/slides/slide2.jpg", "images/slides/slide3.jpg"],
+3. Commit. The photos change every 5 seconds. The photo is shown with a light shade only, so the colours stay natural.
 
-Picture names you can use: rajiv, shivam, ramesh, hemant, nikesh, piyush, navin, kamlesh, kumar, malhar,
-kishor, jagdish, dhimant, rajesh, hotel1, hotel2, goa, ifas.
+## 4. Team photos (portrait)
 
-## 4. Homepage background slideshow and partners (optional)
+All team photos are portrait (4:5) JPG files of 640 x 800 pixels in the folder images.
+To replace one, upload a new file with exactly the same name (for example rajiv.jpg) and commit.
+Best results: send a clear, front-facing photo of at least 800 x 1000 pixels.
+Names: rajiv, shivam, ramesh, hemant, nikesh, rajesh, piyush, navin, kamlesh, kumar, malhar, kishor, jagdish, dhimant.
 
-- Slideshow: upload pictures to the images folder, then in config.js write
-    slideshow: ["images/vadodara1.jpg", "images/vadodara2.jpg"],
-- Partners: in config.js write, for example,
-    partners: [ { name: "Partner name", logo: "images/partner1.png", url: "https://partner.example" } ],
+## 5. Google Drive
 
-## 5. Good to know
+Keep the original photos in your shared Google Drive folder so the whole team can find them.
+Put the web-size copies in the images folder on GitHub (this is reliable).
+Optional: in config.js, inside images, add a Drive link such as
+     rajiv: "https://drive.google.com/thumbnail?id=FILE_ID&sz=w1000",
+Google does not officially support showing Drive pictures on other websites, so this can stop working. Use it only for the preview.
 
-- The preview tells search engines not to list it (noindex), but anyone with the link can open it.
-  Photos of the committee are visible to anyone with the link, so share it only when the committee agrees.
-- Programme, fees, faculty, partner logos and Vadodara pictures are samples.
-- Dr. Nasim Jilani's photo is awaited, so a placeholder is shown.
+## 6. Good to know
+
+- Anyone with the link can open the preview (search engines are asked not to list it). Share the link only when the committee agrees.
+- The programme, fees, faculty and Vadodara pictures are samples. Dr. Nasim Jilani's photo is awaited.
 - There is no admin panel and no registration form here. Registration happens on the external link.
-- Never put passwords or personal data of delegates in this repository.
-- When the preview is no longer needed: Settings, Pages, and switch publishing off, or delete the repository.
+- The partners section has been removed.
+- When the preview is no longer needed: Settings, Pages, switch publishing off, or delete the repository.
