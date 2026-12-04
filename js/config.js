@@ -20,7 +20,7 @@ window.MAFA_CONFIG = {
   //    Upload photos to the folder  images/slides  and list them here.
   //    SIZE: 1920 x 1000 pixels (landscape), JPG, each under 400 KB.
   //    Example: slideshow: ["images/slides/slide1.jpg", "images/slides/slide2.jpg", "images/slides/slide3.jpg"],
-  slideshow: [],
+  slideshow: ["images/vadodara1.jpg", "images/vadodara2.jpg","images/vadodara3.jpg", "images/vadodara4.jpg"],
 
   // 6) Optional picture replacements (see README). Example:
   //    images: { rajiv: "images/new-rajiv.jpg" }
