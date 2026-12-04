@@ -13,7 +13,7 @@ window.MAFA_CONFIG = {
   eventDate: "2027-04-03T08:00:00+05:30",
 
   // 4) Footer contact details. Fill in when ready.
-  contactPhone: "+91 93767 36203",          // example: "+91 98765 43210"
+  contactPhone: "+91 89808 87782",          // example: "+91 98765 43210"
   contactEmail: "info@mafaconclave.com",          // example: "info@yourdomain.com"
 
   // 5) Homepage background slideshow.
