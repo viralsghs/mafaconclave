@@ -1,4 +1,4 @@
-# MAFA 2027: website preview (version 4)
+# MAFA 2027: website preview (version 5)
 
 One multi-page website for both events:
 
@@ -43,6 +43,7 @@ The "Register" button in the menu opens the Registration page, where both events
 
 SIZE: 1920 x 1000 pixels (landscape). JPG. Each file under 400 KB. Use 3 to 5 photos.
 The photos are shown at 50% strength behind the two event panels, so the text stays readable.
+The first screen (both events and the countdown) fits on one screen on phones, tablets and computers.
 How to add:
 1. On GitHub open images, then slides. "Add file", "Upload files", upload the photos, "Commit changes".
 2. In js/config.js write, with your own file names:
@@ -51,7 +52,7 @@ How to add:
 
 ## 4. People photos
 
-All committee, message and faculty photos are in images/people as transparent WebP files (520 x 520 pixels).
+All committee, message and faculty photos are in images/people as transparent WebP files (480 x 600 pixels, portrait).
 The background has been removed and every head has the same size and position, so the cards look uniform.
 To add or replace a photo, send the original to the website team: it needs the same background removal and alignment.
 Best results: a clear, front-facing photo of at least 800 x 1000 pixels, head and shoulders visible.
@@ -61,14 +62,15 @@ mark, tanawat, aalap, dharmang, naresh, meeta (faculty).
 
 ## 5. Pages
 
-Home, Programme (Day 1, Day 2, MAFA Physio Connect), Faculty (international and national), Committee (MAFA Conclave and MAFA Physio Connect),
-Events (workshops with topic icons, Physio Connect, Gala Dinner), Registration (fees), Sponsorship, Venue, Explore Vadodara, Travel.
-Direct links to a tab: programme.html#physio, committee.html#physio, faculty.html#nat.
+Home, Programme (MAFA Conclave with Day 1 and Day 2, and MAFA Physio Connect), Workshops (sessions and topics with pictures), Faculty (international and national),
+Committee (MAFA Conclave and MAFA Physio Connect), Registration (fees), Sponsorship, Venue, Explore Vadodara, Travel.
+Direct links to a tab: programme.html#physio, programme.html#day2, committee.html#physio, faculty.html#nat.
+Workshop pictures are in images/workshops (400 x 600 pixels).
 
 ## 6. Good to know
 
 - Anyone with the link can open the preview (search engines are asked not to list it).
-- The Explore Vadodara pictures are samples.
+- The Explore Vadodara picture boxes are waiting for the organising team's own photographs.
 - There is no admin panel and no registration form here. Registration happens on the external links.
 - When the preview is no longer needed: Settings, Pages, switch publishing off, or delete the repository.
 
@@ -81,3 +83,15 @@ Direct links to a tab: programme.html#physio, committee.html#physio, faculty.htm
 - All people photos: background removed, same head size and position, brightness and colour tone adjusted (Dr. Rajiv Shah brighter; new photos for Drs. Hemant Mathur, Nasim Jilani and Kishor Dudhat).
 - Programme from the agendas: Day 1, Day 2 and MAFA Physio Connect.
 - Faculty, final fees, workshop topics with icons, and a new Sponsorship page.
+
+## 8. What changed in version 5 (15 December 2026)
+
+- Home: MAFA Conclave on the left and MAFA Physio Connect on the right, each with its logo on the left and details on the right; both logos the same size; shorter slideshow area; both events and the countdown fit on the first screen of every device.
+- Programme: a modern timeline. Choose MAFA Conclave (then Day 1 or Day 2) or MAFA Physio Connect.
+- Committee and faculty: rectangle photos in a simple card layout.
+- Photos: Dr. Ramesh Panchal, Dr. Kishor Dudhat and Dr. Nilima Patel corrected; all photos now 4:5 rectangles with the same head position.
+- Workshops page replaces Events: session times and the eight topics with rendered bone pictures.
+- Sponsorship categories shown from Bronze to Platinum.
+- Footer: both logos the same size.
+- Notes removed from the pages.
+
