@@ -9,8 +9,9 @@ window.MAFA_CONFIG = {
   // 2) MAFA Physio Connect 2027: link opened by the "Register Now" buttons for Physio Connect.
   physioRegistrationUrl: "",
 
-  // 3) Link opened by every "Download Brochure" button (a PDF link).
-  brochureUrl: "",
+  // 3) Brochure links (PDF links). The two events have different brochures.
+  brochureUrl: "",           // MAFA Conclave 2027 brochure
+  physioBrochureUrl: "",     // MAFA Physio Connect 2027 brochure
 
   // 4) Countdown target: date and time the conclave starts (India time).
   eventDate: "2027-04-03T08:00:00+05:30",

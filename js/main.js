@@ -11,9 +11,8 @@ function linkUp(sel,url,msg){document.querySelectorAll(sel).forEach(function(a){
   else{a.href='#';a.addEventListener('click',function(e){e.preventDefault();toast(msg)})}})}
 linkUp('.reg-link',C.registrationUrl,'MAFA Conclave registration link will be added soon.');
 linkUp('.reg-physio-link',C.physioRegistrationUrl,'MAFA Physio Connect registration link will be added soon.');
-document.querySelectorAll('.brochure-link').forEach(function(a){
-  if(C.brochureUrl){a.href=C.brochureUrl;a.target='_blank';a.rel='noopener'}
-  else{a.href='#';a.addEventListener('click',function(e){e.preventDefault();toast('Brochure will be added soon.')})}});
+linkUp('.brochure-link',C.brochureUrl,'MAFA Conclave brochure will be added soon.');
+linkUp('.physio-brochure-link',C.physioBrochureUrl,'MAFA Physio Connect brochure will be added soon.');
 document.querySelectorAll('[data-contact]').forEach(function(el){var k=el.getAttribute('data-contact');
   if(k==='phone'&&C.contactPhone){el.textContent=C.contactPhone;el.href='tel:'+C.contactPhone.replace(/[^+\d]/g,'')}
   if(k==='email'&&C.contactEmail){el.textContent=C.contactEmail;el.href='mailto:'+C.contactEmail}});

@@ -1,4 +1,4 @@
-# MAFA 2027: website preview (version 5)
+# MAFA 2027: website preview (version 6)
 
 One multi-page website for both events:
 
@@ -29,7 +29,8 @@ On GitHub open js/config.js, click the pencil icon, change the text between the 
 
 - registrationUrl       : link for the "Register Now" buttons of MAFA Conclave 2027 (next to the MAFA logo)
 - physioRegistrationUrl : link for the "Register Now" buttons of MAFA Physio Connect 2027 (next to the Physio Connect logo)
-- brochureUrl           : link for every "Download Brochure" button
+- brochureUrl           : MAFA Conclave 2027 brochure (PDF link)
+- physioBrochureUrl     : MAFA Physio Connect 2027 brochure (PDF link)
 - eventDate             : countdown date and time
 - contactPhone          : phone number shown in the footer, registration and travel pages
 - contactEmail          : email address shown in the same places
@@ -87,11 +88,19 @@ Workshop pictures are in images/workshops (400 x 600 pixels).
 ## 8. What changed in version 5 (15 December 2026)
 
 - Home: MAFA Conclave on the left and MAFA Physio Connect on the right, each with its logo on the left and details on the right; both logos the same size; shorter slideshow area; both events and the countdown fit on the first screen of every device.
-- Programme: a modern timeline. Choose MAFA Conclave (then Day 1 or Day 2) or MAFA Physio Connect.
+- Programme: choose MAFA Conclave (then Day 1 or Day 2) or MAFA Physio Connect.
 - Committee and faculty: rectangle photos in a simple card layout.
 - Photos: Dr. Ramesh Panchal, Dr. Kishor Dudhat and Dr. Nilima Patel corrected; all photos now 4:5 rectangles with the same head position.
 - Workshops page replaces Events: session times and the eight topics with rendered bone pictures.
 - Sponsorship categories shown from Bronze to Platinum.
 - Footer: both logos the same size.
 - Notes removed from the pages.
+
+## 9. What changed in version 6 (16 December 2026)
+
+- Programme back to the table layout, still with the MAFA Conclave / MAFA Physio Connect and Day 1 / Day 2 choices.
+- Organising Committee centred on the page.
+- Home: taller picture area; MAFA Conclave main title is now "Practical Foot & Ankle Surgery for the Orthopaedic Surgeon", with "Learn the Principles, Master the Techniques" in the small label above it.
+- Home: MAFA Physio Connect now has its own Download Brochure button (separate brochure link: physioBrochureUrl).
+- Dr. Snehal Shah: "Head of the Department, Marengo Asia Hospitals, Vadodara" everywhere, including the welcome message.
 
